@@ -1,0 +1,11 @@
+⚠️ Model File Not Included ( >100MB )
+
+The trained CNN model (plant_disease_prediction_model.h5) is not included in this repository because GitHub restricts file uploads larger than 100 MB.
+
+To run the application, you must do one of the following:
+
+Option 1 — Use Your Own Model
+
+Train a model using the PlantVillage dataset or your custom dataset, then save it as:
+
+trained_model/plant_disease_prediction_model.h5
